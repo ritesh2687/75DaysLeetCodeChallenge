@@ -1170,6 +1170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0595-big-countries](https://github.com/ritesh2687/75DaysLeetCodeChallenge/tree/master/0595-big-countries) |
 | [1070-product-sales-analysis-iii](https://github.com/ritesh2687/75DaysLeetCodeChallenge/tree/master/1070-product-sales-analysis-iii) |
 | [1148-article-views-i](https://github.com/ritesh2687/75DaysLeetCodeChallenge/tree/master/1148-article-views-i) |
+| [1683-invalid-tweets](https://github.com/ritesh2687/75DaysLeetCodeChallenge/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/ritesh2687/75DaysLeetCodeChallenge/tree/master/1757-recyclable-and-low-fat-products) |
 ## Simulation
 |  |
